@@ -1,0 +1,4 @@
+voxcpm
+gradio
+soundfile
+numpy
