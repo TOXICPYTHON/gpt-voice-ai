@@ -2,3 +2,4 @@ voxcpm
 gradio
 soundfile
 numpy
+imageio-ffmpeg
